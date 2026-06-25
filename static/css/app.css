@@ -1,0 +1,74 @@
+body {
+    background-color: #000000 !important;
+    color: #C0C0C0 !important;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+    background-color: #2A0038 !important;
+    border-bottom: 2px solid #5A001F;
+}
+.navbar-brand, .nav-link {
+    color: #C0C0C0 !important;
+}
+.nav-link:hover {
+    color: #B3002D !important;
+}
+
+footer {
+    background-color: #2A0038 !important;
+    color: #C0C0C0 !important;
+    border-top: 2px solid #5A001F;
+}
+
+.card {
+    background-color: #2A0038 !important;
+    color: #C0C0C0 !important;
+    border: 1px solid #5A001F;
+    box-shadow: 0 0 15px rgba(179, 0, 45, 0.3);
+}
+
+.table {
+    background-color: #2A0038 !important;
+    color: #C0C0C0 !important;
+}
+.table thead {
+    background-color: #5A001F !important;
+}
+.table-hover tbody tr:hover {
+    background-color: #B3002D !important;
+    color: #fff !important;
+}
+
+.btn-primary, .btn-warning, .btn-success, .btn-secondary {
+    background-color: #5A001F !important;
+    border: none !important;
+    color: #C0C0C0 !important;
+}
+.btn-primary:hover,
+.btn-warning:hover,
+.btn-success:hover,
+.btn-secondary:hover {
+    background-color: #B3002D !important;
+    color: #fff !important;
+}
+
+h1, h2, h3 {
+    color: #B3002D !important;
+    text-shadow: 0 0 5px rgba(179, 0, 45, 0.5);
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+    .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    .card {
+        margin: 0.5rem;
+        padding: 1rem;
+    }
+}
