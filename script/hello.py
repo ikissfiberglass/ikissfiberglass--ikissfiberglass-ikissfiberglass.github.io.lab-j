@@ -26,7 +26,7 @@ print(
     template.render(
         imie=imie,
         numer=numer,
-        version="3.12.10",
+        version= sys.version,
         executable=sys.executable,
     )
 )
